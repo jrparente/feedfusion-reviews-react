@@ -1,0 +1,67 @@
+{
+  "name": "@feedfusion/reviews-react",
+  "version": "0.0.0",
+  "description": "Official React Server Component for FeedFusion — render your Google reviews with AEO-visible JSON-LD in Next.js apps.",
+  "keywords": [
+    "feedfusion",
+    "google-reviews",
+    "reviews",
+    "react",
+    "nextjs",
+    "server-components",
+    "json-ld",
+    "structured-data"
+  ],
+  "author": "Joana Parente",
+  "license": "MIT",
+  "homepage": "https://www.feed-fusion.com/docs/integrations/google-reviews",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jrparente/feedfusion-reviews-react.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jrparente/feedfusion-reviews-react/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "next": ">=14",
+    "react": ">=18.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^4.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
